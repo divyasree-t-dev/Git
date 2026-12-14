@@ -1,0 +1,77 @@
+﻿* 24ca944 (HEAD -> recovery-demo) feat: add recovery demonstration file
+* 7182df8 (origin/main, main) fix: validate payment amount
+| * 7c26cc3 (feature/payment-notifications) feat: add payment notification documentation
+|/  
+*   c923cb3 merge: resolve payment update conflicts
+|\  
+| * 2181561 (developer-b/payment-updates) feat: improve payment status and refund eligibility
+* | b20362d (developer-a/payment-updates) feat: add payment status and refund status updates
+|/  
+*   6c28579 Merge branch 'feature/refund-validation' into 'main'
+|\  
+| * e8c4f3c (origin/feature/refund-validation, feature/refund-validation) feat: improve refund validation and test coverage
+|/  
+* 8d5f727 feat: improve refund input validation
+* bb47dc7 docs: add refund testing instructions
+* 62cd067 test: add refund validation unit tests
+* 72e2048 feat: implement refund validation
+* 98512cb feat: add payment model
+* bc1bc00 docs: add project documentation and gitignore
+
+========== GIT REFLOG ==========
+24ca944 refs/heads/recovery-demo@{0}: reset: moving to 24ca944
+24ca944 HEAD@{0}: reset: moving to 24ca944
+7182df8 refs/heads/recovery-demo@{1}: reset: moving to HEAD~1
+7182df8 HEAD@{1}: reset: moving to HEAD~1
+24ca944 refs/heads/recovery-demo@{2}: commit: feat: add recovery demonstration file
+24ca944 HEAD@{2}: commit: feat: add recovery demonstration file
+7182df8 refs/heads/recovery-demo@{3}: branch: Created from HEAD
+7182df8 HEAD@{3}: checkout: moving from main to recovery-demo
+7182df8 HEAD@{4}: checkout: moving from feature/payment-notifications to main
+7c26cc3 refs/heads/feature/payment-notifications@{0}: commit: feat: add payment notification documentation
+7c26cc3 HEAD@{5}: commit: feat: add payment notification documentation
+c923cb3 HEAD@{6}: checkout: moving from main to feature/payment-notifications
+7182df8 refs/remotes/origin/main@{0}: update by push
+7182df8 refs/heads/main@{0}: commit: fix: validate payment amount
+7182df8 HEAD@{7}: commit: fix: validate payment amount
+c923cb3 HEAD@{8}: checkout: moving from feature/payment-notifications to main
+c923cb3 HEAD@{9}: reset: moving to HEAD
+c923cb3 refs/heads/feature/payment-notifications@{1}: branch: Created from HEAD
+c923cb3 HEAD@{10}: checkout: moving from main to feature/payment-notifications
+c923cb3 refs/remotes/origin/main@{1}: update by push
+c923cb3 refs/heads/main@{1}: commit (merge): merge: resolve payment update conflicts
+c923cb3 HEAD@{11}: commit (merge): merge: resolve payment update conflicts
+b20362d refs/heads/main@{2}: merge developer-a/payment-updates: Fast-forward
+b20362d HEAD@{12}: merge developer-a/payment-updates: Fast-forward
+6c28579 HEAD@{13}: checkout: moving from developer-b/payment-updates to main
+2181561 refs/heads/developer-b/payment-updates@{0}: commit: feat: improve payment status and refund eligibility
+2181561 HEAD@{14}: commit: feat: improve payment status and refund eligibility
+6c28579 refs/heads/developer-b/payment-updates@{1}: branch: Created from HEAD
+6c28579 HEAD@{15}: checkout: moving from main to developer-b/payment-updates
+6c28579 HEAD@{16}: checkout: moving from developer-a/payment-updates to main
+b20362d refs/heads/developer-a/payment-updates@{0}: commit: feat: add payment status and refund status updates
+b20362d HEAD@{17}: commit: feat: add payment status and refund status updates
+6c28579 refs/heads/developer-a/payment-updates@{1}: branch: Created from HEAD
+6c28579 HEAD@{18}: checkout: moving from main to developer-a/payment-updates
+6c28579 refs/heads/main@{3}: pull origin main: Fast-forward
+6c28579 refs/remotes/origin/main@{2}: pull origin main: fast-forward
+6c28579 HEAD@{19}: pull origin main: Fast-forward
+8d5f727 HEAD@{20}: checkout: moving from feature/refund-validation to main
+e8c4f3c refs/remotes/origin/feature/refund-validation@{0}: update by push
+e8c4f3c refs/heads/feature/refund-validation@{0}: commit: feat: improve refund validation and test coverage
+e8c4f3c HEAD@{21}: commit: feat: improve refund validation and test coverage
+8d5f727 refs/remotes/origin/feature/refund-validation@{1}: update by push
+8d5f727 refs/heads/feature/refund-validation@{1}: branch: Created from HEAD
+8d5f727 HEAD@{22}: checkout: moving from main to feature/refund-validation
+8d5f727 refs/remotes/origin/main@{3}: update by push
+8d5f727 refs/heads/main@{4}: Branch: renamed refs/heads/feature/refund-validation to refs/heads/main
+8d5f727 HEAD@{23}: Branch: renamed refs/heads/feature/refund-validation to refs/heads/main
+8d5f727 refs/heads/main@{5}: commit: feat: improve refund input validation
+8d5f727 HEAD@{25}: commit: feat: improve refund input validation
+bb47dc7 refs/heads/main@{6}: branch: Created from HEAD
+bb47dc7 HEAD@{26}: checkout: moving from main to feature/refund-validation
+bb47dc7 HEAD@{27}: commit: docs: add refund testing instructions
+62cd067 HEAD@{28}: commit: test: add refund validation unit tests
+72e2048 HEAD@{29}: commit: feat: implement refund validation
+98512cb HEAD@{30}: commit: feat: add payment model
+bc1bc00 HEAD@{31}: commit (initial): docs: add project documentation and gitignore
